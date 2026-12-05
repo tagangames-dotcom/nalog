@@ -1,0 +1,11 @@
+PythonProject1
+PythonProject
+pet_projects
+
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.env
